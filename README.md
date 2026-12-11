@@ -6,3 +6,6 @@
 4. `03_tetris/`: pesquisa combinatória exata em Tetris, código comentado, build, testes, medições e política experimental.
 
 Executar cada exemplo a partir da respetiva pasta em Linux. Os resultados de 01 e 02 são históricos; o exemplo 03 foi compilado e testado nesta revisão. Os binários não são incluídos: compilar localmente. Os exemplos não constituem certificação dos 25 artigos. As regras permanecem normativas; as decisões técnicas são propostas experimentais. Segurança, energia, portabilidade, UX e resiliência integral ainda carecem de qualificação.
+
+## Revisão 1.3
+`04_chess/`: pesquisa de xadrez em C/C++, 36 verificações e benchmarks novos, código documentado. O PDF v1.2 permanece integralmente preservado; `Whitepaper_ESE_v1.3.pdf` acrescenta suplemento sobre o xadrez. Os binários não são distribuídos. Não se declara conformidade integral.
