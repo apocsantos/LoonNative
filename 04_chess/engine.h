@@ -11,4 +11,14 @@ uint64_t ese_perft(const char *fen, int depth);
 #ifdef __cplusplus
 }
 #endif
+/* ABI v2 additions; caller owns output and completed-depth pointer. */
+#ifdef __cplusplus
+extern "C" {
+#endif
+uint32_t ese_abi_version(void);
+int ese_iterative(const char *, int, uint32_t, struct ese_result *, int *);
+#ifdef __cplusplus
+}
+#endif
+
 #endif

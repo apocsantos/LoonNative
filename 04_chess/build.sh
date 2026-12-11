@@ -1,6 +1,9 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-c++ -std=c++17 -O3 -fPIC -shared engine.cpp -o libbase.so
-c++ -std=c++17 -O3 -fPIC -shared -DPRUNE engine.cpp -o libab.so
-cc -std=c11 -O2 host.c -ldl -o chess
+: "${CXX:=c++}" "${CC:=cc}" "${CXXFLAGS:=-O3}" "${CFLAGS:=-O2}"
+for variant in base ab tt mask; do
+ case $variant in base) flags='';; ab) flags=-DPRUNE;; tt) flags='-DPRUNE -DTT';; mask) flags='-DPRUNE -DMASK';; esac
+ $CXX -std=c++17 $CXXFLAGS -fPIC -shared $flags engine.cpp -o lib$variant.so
+done
+$CC -std=c11 $CFLAGS host.c -ldl -o chess

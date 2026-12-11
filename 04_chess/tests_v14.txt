@@ -1,0 +1,6 @@
+36/36 checks passed
+38/38 extended checks passed
+2/2 dispatch and supervised execution checks passed (separate run)
+
+GCC UBSan: 36/36 original + 38/38 extended passed.
+Clang UBSan: loader failed, no tests counted.

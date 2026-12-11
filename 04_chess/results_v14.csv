@@ -1,0 +1,17 @@
+position,depth,variant,nodes,score,move,median_ms
+start,3,base,9323,0,b1c3,21.317984
+start,3,ab,1304,0,b1c3,3.350961
+start,3,tt,1304,0,b1c3,5.576469
+start,3,mask,1304,0,b1c3,3.822607
+start,4,base,206604,0,b1c3,332.368578
+start,4,ab,12223,0,b1c3,20.607033
+start,4,tt,12223,0,b1c3,23.55106
+start,4,mask,12223,0,b1c3,21.120743
+kiwipete,3,base,99950,330,e2a6,388.092804
+kiwipete,3,ab,6246,330,e2a6,24.970991
+kiwipete,3,tt,6246,330,e2a6,33.656563
+kiwipete,3,mask,6246,330,e2a6,25.036388
+endgame,4,base,46256,0,e2e3,69.944401
+endgame,4,ab,3482,0,e2e3,6.615269
+endgame,4,tt,3353,0,e2e3,8.861688
+endgame,4,mask,3482,0,e2e3,6.400664
