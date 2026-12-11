@@ -1,0 +1,7 @@
+PASS matching results n= 1
+PASS matching results n= 7
+PASS matching results n= 64
+PASS invalid input x 4 1
+PASS invalid input c 0 1
+PASS invalid input c 2049 1
+PASS invalid input c 4 0

@@ -1,0 +1,7 @@
+PASS equivalent arithmetic
+PASS committed state
+PASS bounded malformed input
+PASS optional module failure
+PASS interrupted transaction
+PASS restart and new commit
+PASS required module fail closed

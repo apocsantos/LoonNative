@@ -1,0 +1,10 @@
+PASS depth 1: equal score -135
+PASS depth 2: equal score -161
+PASS depth 3: equal score -181
+PASS depth 4: equal score 117
+PASS depth 5: equal score 247
+PASS invalid bad/1
+PASS invalid base/0
+PASS invalid cache/6
+PASS missing optional module: base remains available
+9 checks passed
