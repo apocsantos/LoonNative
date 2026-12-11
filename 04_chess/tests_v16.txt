@@ -1,0 +1,6 @@
+36/36 checks passed
+38/38 extended checks passed
+39/39 v1.5 checks passed
+26/26 v1.6 checks passed
+5/5 supervisor checks passed
+Total: 144 checks across these suites (some overlap). Auto dispatch tested separately.

@@ -1,0 +1,16 @@
+position,depth,variant,nodes,score,move,median_ms,median_peak_rss_kib
+start,4,base,206604,0,b1c3,373.719693,1664
+start,4,ab,12223,0,b1c3,21.37577,1664
+start,4,tt,12223,0,b1c3,26.715485,6144
+start,4,mask,12223,0,b1c3,21.452234,1664
+start,4,root,1441,0,b1c3,3.708851,1664
+kiwipete,3,base,99950,330,e2a6,395.81105,1664
+kiwipete,3,ab,6246,330,e2a6,26.251164,1664
+kiwipete,3,tt,6246,330,e2a6,30.904949,6144
+kiwipete,3,mask,6246,330,e2a6,25.660668,1664
+kiwipete,3,root,2348,330,e2a6,10.670428,1664
+endgame,4,base,46256,0,e2e3,70.472565,1664
+endgame,4,ab,3482,0,e2e3,7.688129,1664
+endgame,4,tt,3353,0,e2e3,12.290575,6144
+endgame,4,mask,3482,0,e2e3,7.950651,1664
+endgame,4,root,966,0,e2e3,3.090198,1664

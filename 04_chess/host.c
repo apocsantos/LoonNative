@@ -11,7 +11,7 @@
 int main(int argc,char**argv){
  if(argc!=5&&argc!=6)return 2;
  const char *variant=!strcmp(argv[1],"auto")?ESE_AUTO_VARIANT:argv[1];
- const char *path=!strcmp(variant,"base")?"./libbase.so":!strcmp(variant,"ab")?"./libab.so":!strcmp(variant,"tt")?"./libtt.so":!strcmp(variant,"mask")?"./libmask.so":NULL;
+ const char *path=!strcmp(variant,"base")?"./libbase.so":!strcmp(variant,"ab")?"./libab.so":!strcmp(variant,"tt")?"./libtt.so":!strcmp(variant,"mask")?"./libmask.so":!strcmp(variant,"root")?"./libroot.so":!strcmp(variant,"tactical")?"./libtactical.so":!strcmp(variant,"bitboard")?"./libbitboard.so":!strcmp(variant,"positional")?"./libpositional.so":NULL;
  if(!path)return 2;char *end;long d=strtol(argv[3],&end,10);if(*end||d<1||d>8)return 2;
  struct timespec a,b;clock_gettime(CLOCK_MONOTONIC,&a);
  void *h=dlopen(path,RTLD_NOW|RTLD_LOCAL);if(!h){fprintf(stderr,"module unavailable\n");return 3;}

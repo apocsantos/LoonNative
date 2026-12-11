@@ -61,3 +61,7 @@ Protótipo de pesquisa, não motor competitivo nem jogo completo. Não implement
 
 ## Revisão 1.4
 O README raiz contém o guia conceptual e de reprodução atualizado. `QUALIFICATION.md` documenta os novos mecanismos e a matriz de conformidade. `engine_v13.cpp` e `host_v13.c` são referências históricas, não entradas do build. `results_v14.csv` e `tests_v14.txt` são os resultados atuais. `run_safe.sh` limita recursos, não é uma sandbox. Não usar módulos de terceiros. O benchmark não mede energia. A execução automática usa a política compilada em `policy.h`.
+
+## v1.5
+
+Novas variantes `root`, `tactical`, `positional`. Consultar QUALIFICATION_v15.md para decisões, reprodução e limites. `auto` seleciona `root` no perfil medido. `tactical` e `positional` são experimentais e têm objetivo distinto; não entram na política automática.

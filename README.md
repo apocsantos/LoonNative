@@ -118,3 +118,12 @@ Consultar `04_chess/QUALIFICATION.md` para a matriz de 15 marcos e o estado dos 
 - `04_chess/results_v14.csv` e `tests_v14.txt`: resultados da revisão.
 
 Referências filosóficas: [The Art of Unix Programming](https://www.catb.org/~esr/writings/taoup/html/), [What Modern Software Forgot About Unix](https://youtu.be/io7OMYdS-Ps). Não foi feita uma nova análise integral do vídeo nesta revisão.
+
+## Atualização v1.5 — xadrez: menos trabalho, não mais hardware
+
+O dossier contém sete variantes do motor de xadrez. Cinco calculam o mesmo objetivo material; duas experimentam pesquisa tática e avaliação posicional. A seleção automática escolhe `root` pela latência medida entre variantes equivalentes. Na posição inicial a quatro meios-lances, a pesquisa passou de 206604 para 1441 nós (373,72 para 3,71 ms), com RSS mediano igual de 1664 KiB. Não há demonstração de força competitiva nem de poupança energética. Consultar [qualificação v1.5](04_chess/QUALIFICATION_v15.md), [resultados](04_chess/results_v15.csv) e [testes](04_chess/tests_v15.txt). O PDF v1.3 é preservado como documento histórico; as revisões posteriores encontram-se em Markdown. A Constituição de 25 artigos permanece inalterada.
+
+Para reproduzir: entrar em `04_chess`, executar `sh build.sh`, `python3 test.py`, `python3 test_extended.py`, `python3 test_v15.py`, `python3 bench_v15.py` e novamente `sh build.sh` para incorporar a política gerada. Linux, compiladores C/C++17, Python 3 e GNU time são necessários para os testes/build; Python não é requisito de execução do motor.
+
+## Atualização v1.6
+A secção histórica acima mantém-se para rastreabilidade. A revisão atual tem oito variantes de xadrez, 144 verificações aprovadas e seleção automática de bitboard híbrido. Ver `04_chess/QUALIFICATION_v16.md`, `results_v16.csv` e `tests_v16.txt`. A qualificação CHESS-15 permanece aberta. O PDF consolidado reorganiza a Constituição, diagramas, documentação e código em duas colunas A4; a fonte executável permanece no pacote incorporado. Os resultados de outras revisões e projetos são históricos.
