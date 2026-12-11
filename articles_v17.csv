@@ -1,0 +1,26 @@
+artigo,principio,estado,evidencia,lacuna
+1,Independência tecnológica,P,"module_loader.c, ABI, 11 variantes; CMake e backends Windows/POSIX.",Windows/macOS e substituição em outras arquiteturas não executados.
+2,Polyglot Native Engineering,P,"C, C++ e Fortran; comparação do mesmo objetivo; Python fora do núcleo.",Não se demonstrou superioridade universal de uma linguagem nem energia por variante.
+3,Decomposição da complexidade,D,"Host, motores, kernels, sessão, UI/UCI, sandbox e ferramentas separados.",Demonstrado para este protótipo; manter auditorias à medida que cresce.
+4,Carregamento dinâmico seletivo,D,"Host one-shot abre, pesquisa e descarrega; sessão mantém só variante selecionada.",dlclose lógico não garante libertação física imediata; teste de unload não é prova universal.
+5,Contratos universais,P,"engine.h, game_session.h, module_loader.h; C ABI, buffers do chamador e versão 2.",ABI testada apenas no ambiente local; símbolos opcionais e versionamento devem amadurecer.
+6,Portabilidade binária/arquitetural,P,Core loader POSIX/Windows; fallback escalar; objetos AArch64/RISC-V compilados.,"Não existe execução integral validada em ARM, RISC-V, Windows, macOS ou hardware antigo."
+7,Eficiência acima da fidelidade,P,"Nove candidatos equivalentes, cinco repetições, seleção pure por latência sob limite RSS.","Energia, mais cargas e força de jogo ainda por medir."
+8,Zero bloat em execução,P,"Sem GPU obrigatória, thread único, TT opcional, módulos frios não carregados.","Atividade em repouso, footprint total e energia ainda não qualificados."
+9,Hardware como último recurso,D,"Mesma máquina, mesmo resultado, 206604 para 1441 nós.","Demonstração de redução de trabalho, não requisito mínimo de CPU certificado."
+10,Compreensão por um humano,P,"Fontes, contratos, decisões e diagramas documentados; separação de políticas.",Falta revisão independente de compreensibilidade e complexidade.
+11,Eficiência energética extrema,B,energy.py e protocolo de medição; ambiente sem powercap/RAPL.,Joules/tarefa e consumo em repouso reais obrigatórios; não inferidos a partir do tempo.
+12,Imutabilidade normativa,D,Os 25 artigos mantidos; lacunas explicitadas em vez de alterar critérios.,Ratificação e governação organizacional continuam a depender do responsável.
+13,Residência orientada por perfis,P,1200 pesquisas sintéticas; HOT/COLD medidos; seleção incorporada no build.,"Faltam perfis de utilizadores representativos, pressão de memória e energia."
+14,Eficiência runtime acima de storage,D,Distribuição pode conter 11 motores; só o escolhido é carregado para pesquisar.,Tamanho em disco não é o critério de seleção; medir I/O quando relevante.
+15,Segurança acima de tudo,P,"Modo autenticado, seccomp fail-closed, validação, testes e ameaças documentadas.",Inicializadores antes do filtro; UI/UCI ainda não usam caminho seguro.
+16,Assumir falhas,P,"Mutações, adulteração, ausência de biblioteca, timeout e falha dupla.",Incidentes físicos e cadeia comprometida não exercitados integralmente.
+17,Degradação controlada,P,Fallback root no supervisor de desenvolvimento apenas para objetivo equivalente.,"Falta fallback autenticado, recuperação de sessão e política de degradação geral."
+18,Recuperação verificável,P,Testes de recuperação de pedidos e rollback de posição UCI inválida.,Partida volátil; persistência/recuperação após crash e desastre não implementadas.
+19,Confiança e privilégio mínimos,P,"Seccomp permite apenas chamadas necessárias após load, saída limitada e no_new_privs.","Isolamento pré-load, mesma UID e autenticação integral dos clientes não qualificados."
+20,Segurança pela simplicidade,P,"Pequeno contrato, fronteira de processo, separação de política, sem rede obrigatória.",Revisão independente de complexidade e minimização das defesas ainda necessária.
+21,Sem segurança pelo obscurantismo,D,"Código e modelo públicos, chaves fora do software, algoritmos reconhecidos.",Não é uma prova de segurança absoluta; proteção de segredos legítimos preservada.
+22,Projeto aberto e auditável,P,"Fontes integrais, contratos, modelo de ameaças, evidência e código no PDF/ZIP.","Falta auditoria independente, proveniência e reprodução bit a bit."
+23,TCB mínima,P,"Separação de host, sessão e motores, filtro pequeno; sem runtime Python no motor.","TCB do SO, loader, toolchain e OpenSSL ainda não inventariada/quantificada integralmente."
+24,Eliminar classes de vulnerabilidades,P,Assinatura elimina aceitação de adulterações testadas; filtro reduz chamadas; limites e validação.,C/C++ permanece com risco de memory safety; falta ASan/fuzzing de cobertura e isolamento pré-load.
+25,Segurança baseada em evidência,P,1414 verificações locais e 309 repetições UBSan; modelo de ameaças e limites explícitos.,Não há auditoria independente nem evidência completa para o gate de produção.
